@@ -662,6 +662,7 @@ Clients for commercial social platforms that had their API access cut off in a w
 - [Bookworm](https://babluboy.github.io/bookworm) - Simple eBook reader for elementary OS `#vala` `#gtk3` `#granite`.
 - [Foliate](https://github.com/johnfactotum/foliate) - Simple and modern eBook reader based on [Epub.js](https://github.com/futurepress/epub.js) `#gjs` `#javascript` `#gtk4` `#libadwaita`.
 - [Komikku](https://apps.gnome.org/Komikku) - Manga reader for the GNOME desktop with online and offline reading `#python` `#gtk4` `#libadwaita` `#gnome`.
+- [Malferma Libro](https://github.com/gagafes/malferma-libro) - Ebook reader with a local library, OPDS catalogs, and support for EPUB, FB2, PDF, DjVu and CBZ `#python` `#gtk4` `#libadwaita`.
 
 ### Calculators & Math
 
