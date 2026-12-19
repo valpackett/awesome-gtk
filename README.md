@@ -539,6 +539,7 @@ this list aims to be broader and include apps from various other ecosystems in v
 - [Letter](https://github.com/stalvatero/letter) - Email client for the GNOME desktop, using GNOME Online Accounts, Evolution Data Server and Camel `#vala` `#gtk4` `#libadwaita`.
 - [Mail](https://github.com/elementary/mail) - Email application for the elementary OS desktop `#vala` `#gtk3` `#libhandy` `#granite`.
 - [Postcard](https://postcard.gxanshu.in) - Email client for the GNOME desktop that aims to offer a modern user interface `#python` `#gtk4` `#libadwaita`.
+- [Stamp](https://flathub.org/en/apps/org.tabos.stamp) - Modern personal information management application that provides integrated email and contacts functionality, designed for the GNOME desktop `#c` `#gtk4` `#libadwaita`.
 
 ### File Sharing
 
