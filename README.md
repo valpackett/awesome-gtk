@@ -487,6 +487,7 @@ this list aims to be broader and include apps from various other ecosystems in v
 
 - [Gydl](https://github.com/JannikHv/gydl) - GUI wrapper around [youtube-dl](https://github.com/ytdl-org/youtube-dl) `#python` `#gtk3`.
 - [Parabolic](https://github.com/NickvisionApps/Parabolic) - [yt-dlp](https://github.com/yt-dlp/yt-dlp) graphical fronted `#csharp` `#gtk4` `#libadwaita`.
+- [WiiUDownloader](https://github.com/Xpl0itU/WiiUDownloader) - Download Wii U games, updates, DLC and demos from Nintendo's servers `#go` `#gtk4` `#libadwaita`.
 
 ### Media Encoders
 
