@@ -998,6 +998,7 @@ Clients for commercial social platforms that had their API access cut off in a w
 - [ProtonPlus](https://flathub.org/en/apps/com.vysp3r.ProtonPlus) - Application for managing Windows compatibility tools on Linux (Proton, Wine, DXVK, VKD3D)  `#vala` `#gtk4` `#libadwaita`.
 - [WineCharm](https://github.com/fastrizwaan/WineCharm) - GUI designed to simplify running and managing Windows applications on Linux using Wine `#python` `#gtk4` `#libadwaita`.
 - [WineZGUI](https://flathub.org/en/apps/io.github.fastrizwaan.WineZGUI) - Zenity GUI for managing Wine prefixes and launching Windows binaries through Wine `#python` `#gtk4` `#libadwaita`.
+- [WinHarbor](https://github.com/AtsukiMC/WinHarbor) - Open Linux files with Windows apps through Wine and launch a set of documents from one shortcut `#python` `#gtk4` `#libadwaita`.
 
 ## Development
 
