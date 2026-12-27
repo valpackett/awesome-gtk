@@ -231,6 +231,7 @@ this list aims to be broader and include apps from various other ecosystems in v
 - [ReCast](https://github.com/hardcoeur/recast) - Application for audio and video transcription on the GNOME desktop utilizing (faster-)whisper `#python` `#gtk4` `#libadwaita`.
 - [Speed of Sound](https://www.speedofsound.io) - Voice-typing application `#java` `#gtk4` `#libadwaita`.
 - [TuxTalk](https://tuxtalk.app) - Push-to-talk voice typing tray app that runs Parakeet or Whisper offline and types into the focused window `#python` `#gtk3`.
+- [VoType](https://github.com/stillcuriouscat/votype) - Offline voice typing tray app for Chinese and English, also mixed in one sentence, that types at the cursor on X11 `#python` `#gtk3`.
 
 #### Ambient Sounds
 
