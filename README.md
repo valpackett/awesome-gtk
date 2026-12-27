@@ -1302,6 +1302,7 @@ Clients for commercial social platforms that had their API access cut off in a w
 - [GNOME Network Displays](https://flathub.org/en/apps/org.gnome.NetworkDisplays) - Application transmit video and sound to a remote display (screencasting), supporting Miracast and Chromecast protocols `#c` `#gtk4` `#libadwaita`.
 - [GParted](https://gparted.org) - Partition editor for graphically managing your disk partitions `#c++` `#gtk3`.
 - [Hidamari](https://github.com/jeffshee/hidamari) - Application to configure video wallpaper for X11 and Wayland `#python` `#gtk3`.
+- [Horn](https://github.com/a5alaf/horn) - Reversible performance tuner for kernel, CPU, memory, storage, GPU, network and input settings `#python` `#gtk4`.
 - [HydraPaper](https://flathub.org/en/apps/org.gabmus.hydrapaper) - Wallpaper manager with multi monitor support `#python` `#gtk4` `#libadwaita`.
 - [Ignition](https://flathub.org/en/apps/io.github.flattool.Ignition) - Utility to manage startup apps and scripts (Freedesktop autostart entries) `#gjs` `#typescript` `#gtk4` `#libadwaita`.
 - [KeyMaker](https://flathub.org/en/apps/io.github.tobagin.keysmith) - Utility to generate, manage, and deploy SSH keys `#vala` `#gtk4` `#libadwaita`.
