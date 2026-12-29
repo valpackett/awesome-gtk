@@ -895,6 +895,7 @@ Clients for commercial social platforms that had their API access cut off in a w
 
 ### Chat Bots and Virtual assistants
 
+- [LLM Control Center](https://github.com/gh-wsits/llm-cc) - Control center for managing local `llama.cpp` models and companion AI services (Open WebUI, Whisper STT, Piper TTS, SearXNG) #python #gtk3.
 - [Newelle](https://github.com/qwersyk/Newelle) - Virtual assistant (based on GPT4All) that interacts with the system by running shell commands and execute Python code `#python` `#gtk4` `#libadwaita`.
 
 ## Academia and Research
